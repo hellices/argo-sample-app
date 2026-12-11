@@ -12,7 +12,7 @@ var version = "dev"
 func main() {
 	color := os.Getenv("COLOR")
 	if color == "" {
-		color = "#2563eb"
+		color = "#16a34a"
 	}
 	host, _ := os.Hostname()
 	http.HandleFunc("/healthz", func(w http.ResponseWriter, _ *http.Request) { fmt.Fprintln(w, "ok") })
